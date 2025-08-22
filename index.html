@@ -35,7 +35,7 @@ body, html {
   <div class="hero-text">
     <h1 style="font-size:50px">I am drsk48</h1>
     <p>And I'm a software engineer</p>
-    <p>Check a number is positive, negative, or zero.</p>
+    <p>Check a number is even, odd, or zero.</p>
      <input type="number" id="inputField" placeholder="         Enter number"> <br> <br> 
      <button onclick="abc()">Check</button>
    <p id="result"></p>
@@ -53,10 +53,10 @@ body, html {
                 result.textContent='Zero';
             }
             else if (input %2==!0){
-                result.textContent='Negitive';
+                result.textContent='Odd';
             }
             else if (input %2===0){
-                result.textContent='Positive';
+                result.textContent='Even';
             }
             else {
                 result.textContent='invalid';
